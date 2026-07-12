@@ -1,0 +1,12 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = PMK
+	email = pmk23@mails.tsinghua.edu.cn
+[http]
+	proxy = http://127.0.0.1:7897
+[https]
+	proxy = https://127.0.0.1:7897
